@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FF7900&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Mariem+%F0%9F%91%8B;I+build+things+end+to+end.;API+%E2%86%92+UI+%E2%86%92+CI%2FCD+%E2%86%92+production." alt="Typing intro" />
 
-**Full-stack developer · Engineering student · Tunis 🇹🇳**
+**Full-stack developer · Tunis 🇹🇳**
 
 [Portfolio](https://mariem-jlassi.vercel.app) · [LinkedIn](https://linkedin.com/in/mariem-jlassi) · [Email](mailto:mariemjlassi515@gmail.com)
 
@@ -38,4 +38,4 @@ Traffic lights that adapt in real time: they give priority to emergency vehicles
   <img src="https://skillicons.dev/icons?i=java,spring,angular,react,ts,python,php,symfony,postgres,mysql,mongodb,githubactions,linux,git&perline=7" alt="Tech stack" />
 </p>
 
-<sub>🎓 iTeam University, Engineering Cycle (ranked 3rd in my class) · ISET Radès, IT Licence</sub>
+<sub>🎓 ISET Radès, IT Licence</sub>
