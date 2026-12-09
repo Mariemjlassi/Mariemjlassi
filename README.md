@@ -1,12 +1,20 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FF7900&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Mariem+%F0%9F%91%8B;I+build+things+end+to+end.;API+%E2%86%92+UI+%E2%86%92+CI%2FCD+%E2%86%92+deployment." alt="Typing intro" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=170&section=header&text=MARIEM%20JLASSI&fontSize=44&fontColor=FF7900&fontAlign=50&fontAlignY=45&desc=Full-Stack%20Developer%20%E2%97%86%20Tunis%2C%20Tunisia&descSize=16&descAlignY=68&descColor=D9D9D9" alt="Mariem Jlassi, Full-Stack Developer" width="100%" />
 
-**Full-stack developer · Tunis, Tunisia 🇹🇳**
+<br>
 
-🥈 **2nd place, Orange Summer Challenge 2026**
+*I build things end to end: API → UI → CI/CD → deployment.*
 
-[Portfolio](https://mariem-jlassi.vercel.app) · [LinkedIn](https://linkedin.com/in/mariem-jlassi) · [Email](mailto:mariemjlassi515@gmail.com)
+<br>
+
+<img src="https://img.shields.io/badge/2ND_PLACE-ORANGE_SUMMER_CHALLENGE_2026-FF7900?style=for-the-badge&labelColor=0a0a0a" alt="2nd place, Orange Summer Challenge 2026" />
+
+<br><br>
+
+<a href="https://mariem-jlassi.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0a0a0a?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/mariem-jlassi"><img src="https://img.shields.io/badge/LINKEDIN-0a0a0a?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:mariemjlassi515@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0a0a0a?style=for-the-badge" alt="Email" /></a>
 
 </div>
 
@@ -15,33 +23,67 @@
 > I like building, not just observing. The part I enjoy most is the moment
 > a project leaves my laptop and becomes something others can actually use.
 
-### 🏆 Highlight: Orange Money IQ
+## ◆ Highlight: Orange Money IQ
 
 **2nd place at the Orange Summer Challenge 2026**, an innovation program run by Orange Digital Center Tunisia that pairs young tech talents with startups.
 
-**Orange Money IQ** is an AI and data analytics platform that helps Orange Money understand each customer and act at the right moment. It pairs a gamification layer (gamified KYC, missions, friend challenges, rewards wheel) that enriches customer data on a voluntary basis with a predictive layer (customer segmentation, informal merchant detection, early detection of financial stress) that turns it into decisions.
+**Orange Money IQ** is an AI and data analytics platform that helps Orange Money understand each customer and act at the right moment. It pairs a gamification layer, which enriches customer data on a voluntary basis, with an intelligence layer that turns that data into decisions.
 
-**My role:** Python REST APIs and server-side logic, and the user interface, following secure development and data-protection practices. Built for [Liberexx](#) with my team and an Orange mentor.
+| Gamification layer | Intelligence layer |
+|:--|:--|
+| Gamified KYC<br>Missions<br>Friend challenges<br>Rewards wheel | Customer segmentation<br>Informal merchant detection<br>Early detection of financial stress |
 
-*The code belongs to the project owner and is not public.*
+**My role:** I enriched the gamification layer and the full KYC flow, and connected them to the AI segmentation module, through Python REST APIs and the user interface, following secure development and data-protection practices.
 
-### 🚢 Selected projects
+<sub>Project carried by the startup **Liberexx**. The code belongs to the project owner and is not public.</sub>
 
-**Local tax management app** · *CNI, 2024*
-Spring Boot + Angular, secured with JWT. Deployed on Railway, Netlify and Neon. A GitHub Actions pipeline runs JUnit/Mockito tests and deploys only when they pass.
+## ◆ Selected projects
 
-**[OrgaRH](https://github.com/Mariemjlassi/orgarh-backend)** · *Academic project, graded 18.5/20*
-HR career-management platform. Accounts lock after repeated failed logins, forms are protected by reCAPTCHA v3, and the API is documented with Swagger.
-[backend](https://github.com/Mariemjlassi/orgarh-backend) · [frontend](https://github.com/Mariemjlassi/orgarh-front)
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Local Tax Management App</b><br>
+<sub>CNI · 2024</sub><br><br>
+Spring Boot and Angular application secured with JWT, deployed on Railway, Netlify and Neon. A GitHub Actions pipeline runs JUnit and Mockito tests and deploys only when they pass.
+</td>
+<td width="50%" valign="top">
+<b>OrgaRH</b><br>
+<sub>Academic project · graded 18.5/20</sub><br><br>
+HR career-management platform. Accounts lock after repeated failed logins, forms are protected by reCAPTCHA v3, and the API is documented with Swagger.<br><br>
+<a href="https://github.com/Mariemjlassi/orgarh-backend">Backend</a> · <a href="https://github.com/Mariemjlassi/orgarh-front">Frontend</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Mawashi</b><br>
+<sub>Smart farming · 2026</sub><br><br>
+Livestock-management platform for farmers, vets and admins, on web and mobile. Its standout feature uses GPS geo-fencing to raise health alerts when a disease outbreak is detected nearby.<br><br>
+<sub>Spring Boot · React · React Native · PostgreSQL</sub>
+</td>
+<td width="50%" valign="top">
+<b>Adaptive Traffic Simulation</b><br>
+<sub>Personal project</sub><br><br>
+Traffic lights that adapt in real time: they give priority to emergency vehicles and also take pedestrians and weather into account.<br><br>
+<a href="https://github.com/Mariemjlassi/adaptive-traffic-simulation">View repository</a>
+</td>
+</tr>
+</table>
 
-**Mawashi** · *Smart farming, 2026*
-Livestock-management platform for farmers, vets and admins on web and mobile. Its standout feature uses **GPS geo-fencing** to raise health alerts when a disease outbreak is detected nearby.
-Spring Boot · React · React Native · PostgreSQL
+## ◆ Tech stack
 
-**[Adaptive traffic simulation](https://github.com/Mariemjlassi/adaptive-traffic-simulation)**
-Traffic lights that adapt in real time: they give priority to emergency vehicles and also take pedestrians and weather into account.
+| | |
+|:--|:--|
+| **Backend** | `Java` `Spring Boot` `Python` `PHP` `Symfony` |
+| **Frontend & mobile** | `Angular` `React` `React Native` `TypeScript` |
+| **Data** | `PostgreSQL` `MySQL` `MongoDB` |
+| **DevOps & tools** | `GitHub Actions` `Linux` `Git` |
 
-### 🧰 Tech stack
+<br>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,react,ts,python,php,symfony,postgres,mysql,mongodb,githubactions,linux,git&perline=7"
+<div align="center">
+
+<sub>ISET Radès · IT Licence</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=70&section=footer" width="100%" alt="" />
+
+</div>
