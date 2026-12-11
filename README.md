@@ -30,7 +30,7 @@ Innovation program by Orange Digital Center Tunisia that pairs young tech talent
 <br>
 
 ### Orange Money IQ
-<sub>Flagship project · Startup Liberexx · 2026</sub>
+<sub>Flagship project · Startup Liberrex · 2026</sub>
 
 Orange Money IQ is an AI and data analytics platform that helps Orange Money understand each customer and act at the right moment.
 
